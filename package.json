@@ -1,0 +1,37 @@
+{
+  "name": "dev-docs-skill",
+  "version": "0.1.0",
+  "description": "Reusable OpenCode and Claude Code skill for generating technical documentation from recent code changes.",
+  "main": "install-opencode.js",
+  "bin": {
+    "dev-docs-skill": "./install-opencode.js",
+    "dev-docs-install-opencode": "./install-opencode.js",
+    "dev-docs-install-claude": "./install-claude.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/FabioDenis/dev-docs-skill.git"
+  },
+  "bugs": {
+    "url": "https://github.com/FabioDenis/dev-docs-skill/issues"
+  },
+  "homepage": "https://github.com/FabioDenis/dev-docs-skill#readme",
+  "preferGlobal": true,
+  "scripts": {
+    "install:opencode": "node install-opencode.js",
+    "install:claude": "node install-claude.js"
+  },
+  "keywords": [
+    "opencode",
+    "claude-code",
+    "ai",
+    "documentation",
+    "technical-docs",
+    "developer-tools"
+  ],
+  "author": "Fabio Denis",
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0"
+  }
+}
